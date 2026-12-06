@@ -18,6 +18,10 @@ The project aims to support personalized health insights through the integration
 
 ![HealthTwin AI Homepage](screenshots/homepage.jpeg)
 
+### Doctor view
+
+![HealthTwin AI Dashboard](screenshots/doctor view.jpeg)
+
 ## 🎯 Objectives
 
 - Explore the concept of digital twins in preventive healthcare.
