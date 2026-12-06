@@ -20,7 +20,7 @@ The project aims to support personalized health insights through the integration
 
 ### Doctor view
 
-![HealthTwin AI Dashboard](screenshots/doctor view.jpeg)
+![HealthTwin AI Dashboard](screenshots/doctorview.jpeg)
 
 ## 🎯 Objectives
 
