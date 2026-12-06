@@ -12,6 +12,11 @@
 Traditional healthcare often focuses on identifying health problems after symptoms appear. HealthTwin AI explores a preventive approach by bringing personal health information together in a digital twin concept.
 
 The project aims to support personalized health insights through the integration of patient-related health data.
+## 📸 Application Screenshots
+
+### Homepage
+
+![HealthTwin AI Homepage](screenshots/homepage.jpeg)
 
 ## 🎯 Objectives
 
