@@ -18,15 +18,15 @@ The project aims to support personalized health insights through the integration
 
 ![HealthTwin AI Homepage](screenshots/homepage.jpeg)
 
-### Doctor view
+### Doctorview
 
 ![HealthTwin AI Dashboard](screenshots/doctorview.jpeg)
 
-###Live monitoring
+### Livemonitoring
 
 ![HealthTwin AI Dashboard](screenshots/livemonitoring.jpeg)
 
-### Digital twin
+### Digitaltwin
 
 ![HealthTwin AI Dashboard](screenshots/twin.jpeg)
 
