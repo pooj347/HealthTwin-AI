@@ -108,7 +108,7 @@ Working prototype. The project explores AI-powered preventive healthcare through
 ## 👩‍💻 Developer
 
 **Poojaa Thirunavukarasu**
-
+- Email: stpoojaa@gmail.com
 - GitHub: [pooj347](https://github.com/pooj347)
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/poojaa-thirunavukarasu/)
 - Portfolio: [Beyond Code.](https://pooj347.github.io/poojaa-techfolio/)
